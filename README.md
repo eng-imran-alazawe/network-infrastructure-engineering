@@ -25,29 +25,114 @@ laboratories using Linux, ExtremeXOS and VyOS.
 
 ## Additional Completed Practical Implementations
 
-| Exercise | Engineering Implementation |
-|---|---|
-| E06 | Physical Network Infrastructure and Cabling |
-| E07 | Spanning Tree Protocol (STP) |
-| E08 | Dynamic Routing with OSPF |
-| E09 | Network Segmentation and Firewalls |
-| E10 | Network Address Translation (NAT) |
-| E11 | TCP and UDP Performance Measurement |
-| E12 | Network Configuration and Remote Management |
-| E13 | Apache HTTP Server Infrastructure |
-| E14 | Wireless Network Infrastructure |
-| E15 | Domain Name System (DNS) |
-| E16 | IPv4 and IPv6 Dual-Stack Networking |
-| E17 | Border Gateway Protocol (BGP) |
+The following practical implementations were completed
+during academic Data Networks engineering studies.
 
-All exercises were completed as part of practical
-Data Networks engineering studies.
+### E06 — Physical Network Infrastructure and Cabling
 
-Detailed engineering scope:
-[Advanced Network Engineering Implementations](technical-knowledge/README.md).
+Practical work with network devices, Ethernet cabling,
+physical interfaces and network connectivity.
+Engineering scope includes physical topology design,
+device interconnection, link verification and
+physical-layer troubleshooting.
 
-Original artifacts are available for E01-E05.
-Artifacts for E06-E17 are currently unavailable.
+### E07 — Spanning Tree Protocol (STP)
+
+Configuration of Spanning Tree Protocol in switched
+network environments to prevent Layer 2 loops.
+Engineering scope includes redundant network paths,
+root bridge election, port roles, forwarding and
+blocking states, and topology convergence.
+
+### E08 — Dynamic Routing with OSPF
+
+Implementation of dynamic IPv4 routing using
+Open Shortest Path First (OSPF).
+Engineering scope includes router adjacencies,
+network advertisements, routing table analysis,
+route selection and inter-network connectivity.
+
+### E09 — Network Segmentation and Firewalls
+
+Implementation of network segmentation and firewall
+configuration to control communication between
+network segments. Engineering scope includes traffic
+filtering, firewall rules, access control policies
+and connectivity verification.
+
+### E10 — Network Address Translation (NAT)
+
+Configuration of IPv4 Network Address Translation
+for communication between private and external
+networks. Engineering scope includes address
+translation, gateway functionality, packet flow
+and external connectivity troubleshooting.
+
+### E11 — TCP and UDP Performance Measurement
+
+Practical measurement and analysis of TCP and UDP
+network communication. Engineering scope includes
+throughput, latency, packet loss, transport-layer
+behavior, connection-oriented communication and
+connectionless data transmission.
+
+### E12 — Network Configuration and Remote Management
+
+Practical network configuration and management
+using SSH and HTTP. Engineering scope includes
+remote device access, management connectivity,
+service accessibility, configuration verification
+and network troubleshooting.
+
+### E13 — Apache HTTP Server Infrastructure
+
+Configuration of Apache HTTP Server for distributing
+network resources to client devices.
+Engineering scope includes web server deployment,
+HTTP communication, server-client architecture,
+service accessibility and network connectivity.
+
+### E14 — Wireless Network Infrastructure
+
+Implementation of wireless network connectivity.
+Engineering scope includes WLAN configuration,
+wireless access, client connectivity, integration
+with existing network infrastructure and
+wireless connectivity troubleshooting.
+
+### E15 — Domain Name System (DNS)
+
+Configuration of basic DNS functionality within
+a network environment. Engineering scope includes
+hostname resolution, DNS queries, address records,
+hostname-to-IP mapping and troubleshooting
+name resolution failures.
+
+### E16 — IPv4 and IPv6 Dual-Stack Networking
+
+Implementation of dual-stack network infrastructure
+supporting IPv4 and IPv6 communication.
+Engineering scope includes IPv6 addressing,
+prefix configuration, interface addressing,
+protocol coexistence and network reachability.
+
+### E17 — Border Gateway Protocol (BGP)
+
+Practical implementation of Border Gateway Protocol
+within a network engineering environment.
+Engineering scope includes autonomous systems,
+BGP peer relationships, network prefix advertisements,
+inter-domain routing and Internet routing architecture.
+
+### Implementation Evidence
+
+All exercises listed above were completed during
+academic Data Networks engineering studies.
+
+Original laboratory artifacts are available for
+E01-E05. The original files for E06-E17 are currently
+unavailable. The descriptions document the completed
+exercise scope and associated engineering competencies.
 
 ## Technical Competencies
 

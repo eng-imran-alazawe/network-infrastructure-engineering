@@ -23,116 +23,236 @@ laboratories using Linux, ExtremeXOS and VyOS.
 | [05](lab-05-dhcp-and-static-routing/) | DHCP and Static Routing |
 
 
-## Additional Completed Practical Implementations
+## Network Infrastructure Engineering Experience
 
-The following practical implementations were completed
-during academic Data Networks engineering studies.
+Throughout my ICT Engineering studies, specializing in
+Data Networks, I have designed, configured, managed and
+troubleshot network infrastructure in practical laboratory
+environments.
 
-### E06 — Physical Network Infrastructure and Cabling
+My hands-on experience covers physical networking,
+Ethernet switching, dynamic routing, network security,
+network services and Internet connectivity.
 
-Practical work with network devices, Ethernet cabling,
-physical interfaces and network connectivity.
-Engineering scope includes physical topology design,
-device interconnection, link verification and
-physical-layer troubleshooting.
+### Physical Network Infrastructure
 
-### E07 — Spanning Tree Protocol (STP)
+I worked with physical network devices, Ethernet cabling,
+network interfaces and device interconnections to establish
+functional network infrastructure.
 
-Configuration of Spanning Tree Protocol in switched
-network environments to prevent Layer 2 loops.
-Engineering scope includes redundant network paths,
-root bridge election, port roles, forwarding and
-blocking states, and topology convergence.
+My experience includes understanding how routers, switches
+and end devices interact within a network topology, identifying
+connectivity problems and understanding the relationship
+between physical connections and logical network configuration.
 
-### E08 — Dynamic Routing with OSPF
+I developed practical knowledge of network infrastructure
+requirements, interface connectivity and physical-layer
+troubleshooting.
 
-Implementation of dynamic IPv4 routing using
-Open Shortest Path First (OSPF).
-Engineering scope includes router adjacencies,
-network advertisements, routing table analysis,
-route selection and inter-network connectivity.
+### Spanning Tree Protocol and Layer 2 Redundancy
 
-### E09 — Network Segmentation and Firewalls
+I configured Spanning Tree Protocol (STP) in switched network
+environments to address Layer 2 loops and understand how
+redundant network paths can be maintained safely.
 
-Implementation of network segmentation and firewall
-configuration to control communication between
-network segments. Engineering scope includes traffic
-filtering, firewall rules, access control policies
-and connectivity verification.
+My work covered the principles of root bridge election,
+switch port roles, forwarding and blocking states, and
+topology convergence.
 
-### E10 — Network Address Translation (NAT)
+I understand how switching loops can cause broadcast storms,
+duplicate Ethernet frames and MAC address table instability,
+and how STP maintains a loop-free logical topology while
+allowing physical redundancy.
 
-Configuration of IPv4 Network Address Translation
-for communication between private and external
-networks. Engineering scope includes address
-translation, gateway functionality, packet flow
-and external connectivity troubleshooting.
+### Dynamic Routing and OSPF
 
-### E11 — TCP and UDP Performance Measurement
+I configured Open Shortest Path First (OSPF) to enable
+dynamic routing between interconnected IPv4 networks.
 
-Practical measurement and analysis of TCP and UDP
-network communication. Engineering scope includes
-throughput, latency, packet loss, transport-layer
-behavior, connection-oriented communication and
-connectionless data transmission.
+My practical experience includes dynamic route propagation,
+router neighbor relationships, network advertisements and
+routing table analysis.
 
-### E12 — Network Configuration and Remote Management
+I developed an understanding of how link-state routing
+protocols calculate network paths, respond to topology
+changes and reduce the administrative overhead associated
+with manually maintaining static routes.
 
-Practical network configuration and management
-using SSH and HTTP. Engineering scope includes
-remote device access, management connectivity,
-service accessibility, configuration verification
-and network troubleshooting.
+This experience provides a foundation for designing and
+troubleshooting scalable routed network infrastructure.
 
-### E13 — Apache HTTP Server Infrastructure
+### Network Segmentation and Firewall Security
 
-Configuration of Apache HTTP Server for distributing
-network resources to client devices.
-Engineering scope includes web server deployment,
-HTTP communication, server-client architecture,
-service accessibility and network connectivity.
+I implemented network segmentation and configured firewalls
+to control communication between different network segments.
 
-### E14 — Wireless Network Infrastructure
+My work focused on separating network resources, controlling
+permitted traffic and understanding how firewall policies
+protect internal infrastructure against unauthorized access.
 
-Implementation of wireless network connectivity.
-Engineering scope includes WLAN configuration,
-wireless access, client connectivity, integration
-with existing network infrastructure and
-wireless connectivity troubleshooting.
+I developed practical knowledge of traffic filtering,
+source and destination addressing, protocol-based access
+control and the relationship between routing, segmentation
+and security policies.
 
-### E15 — Domain Name System (DNS)
+I understand the importance of limiting unnecessary
+communication between network segments and maintaining
+controlled access to network services.
 
-Configuration of basic DNS functionality within
-a network environment. Engineering scope includes
-hostname resolution, DNS queries, address records,
-hostname-to-IP mapping and troubleshooting
-name resolution failures.
+### Network Address Translation
 
-### E16 — IPv4 and IPv6 Dual-Stack Networking
+I configured Network Address Translation (NAT) within
+IPv4 network environments to support communication between
+private networks and external network resources.
 
-Implementation of dual-stack network infrastructure
-supporting IPv4 and IPv6 communication.
-Engineering scope includes IPv6 addressing,
-prefix configuration, interface addressing,
-protocol coexistence and network reachability.
+My experience covers the relationship between private and
+public addressing, gateway functionality, packet forwarding
+and address translation.
 
-### E17 — Border Gateway Protocol (BGP)
+I understand how NAT modifies addressing information,
+how return traffic is associated with translated connections
+and why address translation is widely used in IPv4
+infrastructure.
 
-Practical implementation of Border Gateway Protocol
-within a network engineering environment.
-Engineering scope includes autonomous systems,
-BGP peer relationships, network prefix advertisements,
-inter-domain routing and Internet routing architecture.
+This work strengthened my understanding of external
+connectivity and gateway-related network troubleshooting.
 
-### Implementation Evidence
+### TCP and UDP Network Performance
 
-All exercises listed above were completed during
-academic Data Networks engineering studies.
+I performed practical network communication measurements
+using Transmission Control Protocol (TCP) and User Datagram
+Protocol (UDP).
 
-Original laboratory artifacts are available for
-E01-E05. The original files for E06-E17 are currently
-unavailable. The descriptions document the completed
-exercise scope and associated engineering competencies.
+My work focused on understanding the performance and
+behavioral differences between connection-oriented and
+connectionless communication.
+
+I developed knowledge of throughput, latency, packet loss,
+reliable data delivery, retransmission and transport-layer
+communication.
+
+I understand how protocol selection affects application
+performance and how network measurements can support
+the identification of connectivity and performance problems.
+
+### Remote Network Configuration and Management
+
+I worked with SSH and HTTP for network configuration,
+remote access and infrastructure management.
+
+My practical experience includes accessing network
+resources remotely, understanding management connectivity
+and working with network configuration interfaces.
+
+I understand the differences between encrypted remote
+administration through SSH and HTTP-based communication,
+including their operational and security implications.
+
+This experience supports my ability to administer network
+infrastructure and investigate management connectivity
+and service accessibility issues.
+
+### Apache Web Server Infrastructure
+
+I configured Apache HTTP Server to distribute resources
+within a network environment.
+
+My work involved deploying web services and understanding
+communication between servers and client devices through
+HTTP.
+
+I developed practical knowledge of web server infrastructure,
+network service accessibility, client-server communication
+and the dependencies between application services and
+underlying network connectivity.
+
+This experience strengthened my understanding of how
+network infrastructure supports application delivery.
+
+### Wireless Network Infrastructure
+
+I configured wireless network connectivity and worked with
+Wireless Local Area Network (WLAN) infrastructure.
+
+My experience covers wireless client connectivity,
+integration of wireless devices into network environments
+and the relationship between wireless access and wired
+network infrastructure.
+
+I understand the role of wireless access points, network
+identification, addressing and connectivity requirements
+in providing network access to end devices.
+
+### DNS Infrastructure and Name Resolution
+
+I configured basic Domain Name System (DNS) functionality
+within a network environment.
+
+My work focused on enabling communication through
+hostnames rather than relying exclusively on IP addresses.
+
+I developed practical knowledge of DNS queries, hostname
+resolution, address records and the relationship between
+DNS services and network accessibility.
+
+I understand how name resolution failures can affect
+application availability even when underlying IP
+connectivity is functioning correctly.
+
+### IPv4 and IPv6 Dual-Stack Infrastructure
+
+I implemented dual-stack networking to support both IPv4
+and IPv6 communication within a network environment.
+
+My experience includes IPv6 addressing, prefix notation,
+interface addressing and the coexistence of both Internet
+Protocol versions.
+
+I developed an understanding of IPv6 address architecture,
+link-local addressing, global unicast addressing and
+IPv6 network reachability.
+
+This practical work strengthened my understanding of
+modern IP infrastructure and the transition from
+IPv4-only environments to dual-stack networking.
+
+### Border Gateway Protocol and Internet Routing
+
+I configured Border Gateway Protocol (BGP) as part of
+practical Internet routing exercises.
+
+My experience covers autonomous systems, BGP peer
+relationships, network prefix advertisements and
+inter-domain routing principles.
+
+I developed an understanding of how independently
+administered networks exchange routing information
+and establish connectivity across interconnected
+network infrastructures.
+
+I understand the fundamental differences between
+interior gateway protocols such as OSPF and exterior
+gateway protocols such as BGP, including their roles
+in enterprise and Internet-scale routing.
+
+### Engineering Approach
+
+My approach to network engineering combines infrastructure
+configuration with an understanding of the underlying
+protocols, packet flow, network architecture, security
+requirements and troubleshooting methodologies.
+
+I apply these competencies across network infrastructure,
+Linux systems, infrastructure automation, virtualization
+and cloud-oriented environments.
+
+### Portfolio Evidence
+
+The experience described above is based on completed
+academic practical implementations. Selected original
+laboratory artifacts are retained locally, while other
+implementations are documented through their engineering
+scope because the original files are no longer available.
 
 ## Technical Competencies
 
